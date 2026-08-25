@@ -1,0 +1,36 @@
+[
+  { "id": 1, "componenteCurricular": "Língua Portuguesa", "professor": "Carolina Correia Machado Bueno", "diaSemana": "Segunda", "ordemAula": 1 },
+  { "id": 2, "componenteCurricular": "Programação Back-end", "professor": "Patrick de Oliveira Rosa Staroin", "diaSemana": "Segunda", "ordemAula": 2 },
+  { "id": 3, "componenteCurricular": "Língua Portuguesa", "professor": "Carolina Correia Machado Bueno", "diaSemana": "Segunda", "ordemAula": 3 },
+  { "id": 4, "componenteCurricular": "Banco de Dados", "professor": "Patrick de Oliveira Rosa Staroin", "diaSemana": "Segunda", "ordemAula": 4 },
+  { "id": 5, "componenteCurricular": "Banco de Dados", "professor": "Patrick de Oliveira Rosa Staroin", "diaSemana": "Segunda", "ordemAula": 5 },
+  { "id": 6, "componenteCurricular": "Educação Financeira", "professor": "Fabieli Capri Michelis Mantuani", "diaSemana": "Segunda", "ordemAula": 6 },
+
+  { "id": 7, "componenteCurricular": "Física", "professor": "Eleandro Andrade Matos", "diaSemana": "Terça", "ordemAula": 1 },
+  { "id": 8, "componenteCurricular": "Física", "professor": "Eleandro Andrade Matos", "diaSemana": "Terça", "ordemAula": 2 },
+  { "id": 9, "componenteCurricular": "Sociologia", "professor": "Priscila Souza Silva", "diaSemana": "Terça", "ordemAula": 3 },
+  { "id": 10, "componenteCurricular": "Banco de Dados", "professor": "Patrick de Oliveira Rosa Staroin", "diaSemana": "Terça", "ordemAula": 4 },
+  { "id": 11, "componenteCurricular": "Filosofia", "professor": "Ronaldo Mainardes Lemes Pinheiro", "diaSemana": "Terça", "ordemAula": 5 },
+  { "id": 12, "componenteCurricular": "Programação Back-end", "professor": "Patrick de Oliveira Rosa Staroin", "diaSemana": "Terça", "ordemAula": 6 },
+
+  { "id": 13, "componenteCurricular": "Língua Inglesa", "professor": "Adriele Siqueira", "diaSemana": "Quarta", "ordemAula": 1 },
+  { "id": 14, "componenteCurricular": "Matemática", "professor": "Ines Vitória Nabozny Pinheiro", "diaSemana": "Quarta", "ordemAula": 2 },
+  { "id": 15, "componenteCurricular": "Educação Física", "professor": "Samuel Scheiffer", "diaSemana": "Quarta", "ordemAula": 3 },
+  { "id": 16, "componenteCurricular": "Educação Física", "professor": "Samuel Scheiffer", "diaSemana": "Quarta", "ordemAula": 4 },
+  { "id": 17, "componenteCurricular": "Matemática", "professor": "Ines Vitória Nabozny Pinheiro", "diaSemana": "Quarta", "ordemAula": 5 },
+  { "id": 18, "componenteCurricular": "Língua Portuguesa", "professor": "Carolina Correia Machado Bueno", "diaSemana": "Quarta", "ordemAula": 6 },
+
+  { "id": 19, "componenteCurricular": "Inovação Tec e Empreend", "professor": "Rosa Cristina Hoffmann", "diaSemana": "Quinta", "ordemAula": 1 },
+  { "id": 20, "componenteCurricular": "Filosofia", "professor": "Ronaldo Mainardes Lemes Pinheiro", "diaSemana": "Quinta", "ordemAula": 2 },
+  { "id": 21, "componenteCurricular": "Programação Front-end", "professor": "Josiane Andrade", "diaSemana": "Quinta", "ordemAula": 3 },
+  { "id": 22, "componenteCurricular": "Língua Inglesa", "professor": "Adriele Siqueira", "diaSemana": "Quinta", "ordemAula": 4 },
+  { "id": 23, "componenteCurricular": "Programação Back-end", "professor": "Patrick de Oliveira Rosa Staroin", "diaSemana": "Quinta", "ordemAula": 5 },
+  { "id": 24, "componenteCurricular": "Sociologia", "professor": "Priscila Souza Silva", "diaSemana": "Quinta", "ordemAula": 6 },
+
+  { "id": 25, "componenteCurricular": "Inovação Tec e Empreend", "professor": "Rosa Cristina Hoffmann", "diaSemana": "Sexta", "ordemAula": 1 },
+  { "id": 26, "componenteCurricular": "Inovação Tec e Empreend", "professor": "Rosa Cristina Hoffmann", "diaSemana": "Sexta", "ordemAula": 2 },
+  { "id": 27, "componenteCurricular": "História", "professor": "Helcio Jose Lourenco", "diaSemana": "Sexta", "ordemAula": 3 },
+  { "id": 28, "componenteCurricular": "Programação Front-end", "professor": "Josiane Andrade", "diaSemana": "Sexta", "ordemAula": 4 },
+  { "id": 29, "componenteCurricular": "História", "professor": "Helcio Jose Lourenco", "diaSemana": "Sexta", "ordemAula": 5 },
+  { "id": 30, "componenteCurricular": "Programação Front-end", "professor": "Josiane Andrade", "diaSemana": "Sexta", "ordemAula": 6 }
+]
